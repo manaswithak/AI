@@ -1,7 +1,7 @@
 # Project Name
 
 ## About Me
-Hi, I'm **Manaswitha**, a B.Tech Artificial Intelligence and Data Science student at Parul University.
+Hi, I'm **Manaswitha**, a B.Tech Artificial Intelligence and Data Science student at Parul University. I'm from **Bangalore, India**.
 
 ## Description
 This project is created as part of my academic work.
