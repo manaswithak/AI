@@ -1,5 +1,8 @@
 # Project Name
 
+## About Me
+Hi, I'm **Manaswitha**, a B.Tech Artificial Intelligence and Data Science student at Parul University.
+
 ## Description
 This project is created as part of my academic work.
 
@@ -16,4 +19,6 @@ This project is created as part of my academic work.
 ## Installation
 Clone this repository:
 
-git clone YOUR_GITHUB_REPOSITORY_URL
+```bash
+git clone https://github.com/manaswithak/AI.git
+```
